@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,rtf100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="icon" type="image/x-icon" href="favicon.png">
+   <script>       tailwind.config = { darkMode: "class" };     </script>
+<script src="https://unpkg.com/lucide@latest"></script>
+    <title>Idy concepts</title>
+</head>
+<body class="text-xl">
+ <div class="bg-black text-white py-2 overflow-hidden text-xs font-medium uppercase tracking-widest border-b border-gray-800">
+        <div class="scrolling-text">
+            Free shipping on orders over $150 — Shop the new Spring Collection — 10% off for new subscribers — 
+        </div>
+    </div>
+
+    <nav class=" bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+
+                <div class="flex lg:hidden">
+                    <button id="menu-btn" class="text-gray-900 p-2 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-black">
+                        IDY<span class="font-light">CONCEPTS</span>
+                    </a>
+                </div>
+
+                <div class="hidden lg:flex space-x-8">
+                    <a href="newArrivals.html" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">NEW ARRIVALS</a>
+                    <a href="sale.html" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">SHOP ALL</a>
+                    <a href="collection.html" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">COLLECTIONS</a>
+                    <a href="#" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">SALE</a>
+                </div>
+                 <a href="#" class="block text-gray-900 hover:text-gray-500 transition-colors"></a>
+                        <div id="cart-icon-container" class="relative cursor-pointer p-2">
+            <!-- SVG Cart Icon -->
+<div id="cart-icon-container" onclick="toggleCart(true)" class="relative cursor-pointer p-2 flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span id="cart-count" class="absolute -top-1 -right-1 bg-black text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold ">
+            0
+        </span>
+    </div>
+</div>
+                   
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div id="overlay" class="fixed inset-0 bg-black/40 z-[60] hidden opacity-0 transition-opacity"></div>
+    
+    <div id="mobile-menu" class="fixed top-0 left-0 bottom-0 w-80 bg-white z-[70] p-6 shadow-2xl flex flex-col">
+        <div class="flex justify-between items-center mb-10">
+            <span class="text-xl font-bold">MENU</span>
+            <button id="close-btn" class="text-gray-500 hover:text-black">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+        
+        <div class="flex flex-col space-y-6 text-lg font-medium">
+            <a href="index.html" class="border-b border-gray-100 pb-2">Home</a>
+            <a href="#" class="border-b border-gray-100 pb-2">Shop All</a>
+            <a href="sale.html#men" class="border-b border-gray-100 pb-2">Men</a>
+            <a href="sale.html#women" class="border-b border-gray-100 pb-2">Women</a>
+            <a href="#" class="text-red-600">Sale</a>
+        </div>
+
+        <div class="mt-auto pt-10 border-t border-gray-100">
+            <div class="flex flex-col space-y-4 text-sm text-gray-500">
+                <a href="#">My Account</a>
+                <a href="newArrivals.html">Order Tracking</a>
+                <a href="i">New Arrivals</a>
+            </div>
+        </div>
+    </div>
+
+<section id="aboutus">
+    <div class="aboutus-content">
+        <h1 class="text-7xl mb-9">idy concepts</h1>
+        <p>Minimalist style for your modern soul</p>
+        <a href="#"class="btn">Shop Collection</a>
+    </div>
+</section>
+<section class="watwehv">
+    <div class="slider-container">
+    <div class="slider">
+        <div class="slide" style="--i: 0;"><img src="images/flyer.png" alt="New Arrival"></div>
+        <div class="slide" style="--i: 1;"><img src="images/Givenchy Introduces Gentlemen Only Intense Fragrance – The Fashionisto.jpg" alt="Summer Collection"></div>
+        <div class="slide" style="--i: 2;"><img src="/images/Baskets respirantes et décontractées pour hommes et femmes, chaussures de course de luxe, à la mode,.jpg" alt="Accessories"></div>
+        <div class="slide" style="--i: 2;"><img src="/images/Men Lion Print Short Sleeve T-Shirt And Shorts Set, Summer.jpg" alt="Accessories"></div>
+        <div class="slide" style="--i: 2;"><img src="images/Pink Gray White Black Custom Nike Air Force 1.jpg" alt="Accessories"></div>
+        <div class="slide" style="--i: 2;"><img src="/images/Men s Varsity Jacket School Uniforms Daily Wear Warm Button Pocket Spring Fall Color Block Comfort Leisure Standing Collar Black White Blue Jacket.jpg" alt="Accessories"></div>
+    </div>
+</div>
+</section>
+<section class="boutique-hero">
+  <video autoplay muted loop playsinline poster="fallback-image.jpg" class="video-bg">
+    <source src="/images/vid.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay-content">
+    <h1 class="text-7xl mb-8">New Arrivals</h1>
+    <p>Experience the IDY Concepts Collection</p>
+    <a href="#shop" class="shop-btn">Shop Now</a>
+  </div>
+</section>
+<section id="gridcard">
+<div class="boutique-grid">
+  <div class="grid-card video-card">
+    <video autoplay muted loop playsinline poster="video-thumbnail.jpg">
+      <source src="/images/vid2.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay">
+      <span class="play-icon">▶</span>
+    </div>
+  </div>
+
+  <div class="grid-card">
+    <img src="images/Mens Sneakers Fashion Casual Running Shoes Lover Gym Shoes Light Breathe Comfort Outdoor Air ___.jpg" alt="Boutique Item">
+  </div>
+  <div class="grid-card">
+    <img src="/images/Herrstövlar med Lapptäcke Design och Komfort, Brun _ 40.jpg" alt="Boutique Item">
+  </div>
+  <div class="grid-card">
+    <img src="images/OGIY.jpg" alt="Boutique Item">
+  </div>
+  <div class="grid-card">
+    <img src="images/Tuta intera casual estiva da donna con stampa in bianco e nero, collo ad aletta, cerniera, gamba ampia, versatile, adatta per spiaggia e resort, primavera_estate 2025.jpg" alt="Boutique Item">
+  </div>
+  <div class="grid-card">
+    <img src="images/perfumes.png" alt="Boutique Item">
+  </div>
+</div>
+</section>
+<section class="toppicks">
+    <h2>Top picks right now</h2>
+    
+    <div class="container">
+    <div class="child">
+        <div class="image-container">
+            <img src="" alt="">
+            <span class="badge">NEW FLAGSHIP 🌟</span>
+        </div>
+        <div class="product-title">The Leather Duffel — Brown</div>
+        <div class="product-price">₦485,000.00</div>
+        <button onclick="addToCart('The Leather Duffel — Brown', 485000, 'images/Empire Floral Area Rug Multicolor Victorian Carpet Synthetics Stain Resistant Anti-Slip Backing Pet Friendly Rug for Lounge - Coffee _ 5\'11 x 9\'2.jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/Los 20 Mejores Perfumes De Hombre Para El Otoño.jpg" alt="">
+        </div>
+        <div class="product-title">Cargo Pants — Khaki</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦68,500.00</div>
+        <button onclick="addToCart('Cargo Pants — Khaki', 68500, '/images/Los 20 Mejores Perfumes De Hombre Para El Otoño.jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/download (10).jpg" alt="">
+        </div>
+        <div class="product-title">Cargo Pants — Army Green</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦68,500.00</div>
+        <button onclick="addToCart('Cargo Pants — Army Green', 68500, '/images/download (10).jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/download (4).jpg" alt="">
+        </div>
+        <div class="product-title">Essential Watch — Onyx</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦150,000.00</div>
+        <button onclick="addToCart('Essential Watch — Onyx', 150000, '/images/download (4).jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/download (5).jpg" alt="">
+        </div>
+        <div class="product-title">Essential Watch — Silver</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦165,000.00</div>
+        <button onclick="addToCart('Essential Watch — Silver', 165000, '/images/download (5).jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/Claim Dot Men's Colorful Random Printed Sleeveless Tank Top And Shorts Set, Cozy Outfits _ SHEIN South Africa.jpg" alt="">
+        </div>
+        <div class="product-title">Summer Tank Set</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦28,000.00</div>
+        <button onclick="addToCart('Summer Tank Set', 28000, '/images/Claim Dot Men\'s Colorful Random Printed Sleeveless Tank Top And Shorts Set, Cozy Outfits _ SHEIN South Africa.jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="images/Streetwear Fall Outfit Idea_ Black & White Graphic T-Shirt Set.jpg" alt="">
+        </div>
+        <div class="product-title">Graphic Streetwear Set</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦42,000.00</div>
+        <button onclick="addToCart('Graphic Streetwear Set', 42000, 'images/Streetwear Fall Outfit Idea_ Black & White Graphic T-Shirt Set.jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="child">
+        <div class="image-container">
+            <img src="/images/2pcs Men's Casual Contrasting Patch Shirt And Long Pants Set, Perfect For Summer And Summer Vacations And Daily Styling On Hawaiian Beaches_ It Is Also An Excellent Gift For A Boyfriend Or Husband.jpg" alt="">
+        </div>
+        <div class="product-title">Contrast Patch Shirt Set</div>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">₦52,000.00</div>
+        <button onclick="addToCart('Contrast Patch Shirt Set', 52000, '/images/2pcs Men\'s Casual Contrasting Patch Shirt And Long Pants Set, Perfect For Summer And Summer Vacations And Daily Styling On Hawaiian Beaches_ It Is Also An Excellent Gift For A Boyfriend Or Husband.jpg')" class="w-full bg-white text-black py-3 rounded-lg hover:bg-zinc-800 hover:text-white transition-all font-medium uppercase text-xs tracking-widest">
+            Add to Cart
+        </button>
+    </div>
+</div>
+</section> -->
+     <div id="payout-section" class="max-w-4xl mx-auto hidden transition-all duration-500">
+        <div class="bg-white p-8 rounded-2xl shadow-xl border-t-3 border-black">
+            <h2 class="text-1xl font-bold mb-6 italic tracking-tight underline">Payout Summary</h2>
+            
+            <div id="cart-items-list" class="space-y-4 mb-8">
+                <!-- Items injected here via JS -->
+            </div>
+
+            <div class="border-t pt-6 space-y-2">
+                <div class="flex justify-between text-gray-500">
+                    <span>Subtotal</span>
+                    <span id="subtotal-val">$0</span>
+                </div>
+                <div class="flex justify-between text-gray-500">
+                    <span>Shipping</span>
+                    <span>Calculated at checkout</span>
+                </div>
+                <div class="flex justify-between text-xl font-bold pt-4">
+                    <span>Total Due</span>
+                    <span id="total-val">$0</span>
+                </div>
+            </div>
+
+            <button onclick="processCheckout()" class="w-full mt-8 bg-black text-white py-4 rounded-xl font-bold text-lg hover:bg-zinc-900 transition-all">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+    <footer>
+      <footer class="footer-sharp">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2 class="footer-logo">IDY CONCEPTS</h2>
+            <p class="footer-tagline">Defining the future of luxury streetwear.</p>
+        </div>
+
+        <div class="footer-socials">
+            <span class="social-title">Connect with us</span>
+            <div class="social-icons">
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-1 1-2 1.25C19 3.13 17 2 15 2c-3.5 0-6 3-6 6v1c-5 0-8-3-8-3s-1 4 2 6c-1.5 0-3-1-3-1s0 5 4 6c-1 1-3 1-3 1s1 3 6 3 9-4 9-12c0-.5 0-1-.1-1.5L22 4z"></path></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-nav">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 IDY CONCEPTS. All Rights Reserved.
+    </div>
+</footer>
+    </footer>
+  <!-- <a href="https://wa.me/08036279064"><img width="48" height="48" src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="whatsapp--v1"/></a> -->
+
+</body>
+<script src="script.js"></script>
+<script>
+  lucide.createIcons();
+</script>
+<script src=""></script>
+</html>

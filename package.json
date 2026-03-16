@@ -1,0 +1,19 @@
+{
+  "name": "tailwind-project",
+  "version": "1.0.0",
+  "description": "Tailwind CSS project with build and watch scripts",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./style.css -o ./dist/output.css",
+    "watch": "tailwindcss -i ./style.css -o ./dist/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  },
+  "dependencies": {
+    "tailwind": "^4.0.0"
+  }
+}

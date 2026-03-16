@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="icon" type="image/x-icon" href="favicon.png">
+   <script>       tailwind.config = { darkMode: "class" };     </script>
+<script src="https://unpkg.com/lucide@latest"></script>
+    <title>New Arrivals</title>
+</head>
+<body class="text-xl">
+ <div class="bg-black text-white py-2 overflow-hidden text-xs font-medium uppercase tracking-widest border-b border-gray-800">
+        <div class="scrolling-text">
+            Free shipping on orders over $150 — Shop the new Spring Collection — 10% off for new subscribers — 
+        </div>
+    </div>
+
+    <nav class=" bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+
+                <div class="flex lg:hidden">
+                    <button id="menu-btn" class="text-gray-900 p-2 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-black">
+                        IDY<span class="font-light">CONCEPTS</span>
+                    </a>
+                </div>
+
+                <div class="hidden lg:flex space-x-8">
+                    <a href="index.html" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">HOME</a>
+                    <a href="" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">SHOP ALL</a>
+                    <a href="#" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">COLLECTIONS</a>
+                    <a href="#" class="text-sm font-medium text-gray-900 hover:text-gray-500 transition-colors">SALE</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+        <button
+        id="theme-toggle"
+        class="p-2 rounded-full border border-zinc-200 dark:border-zinc-800 transition-transform active:scale-95"
+      >
+        <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+      </button>
+                 <a href="#" class="block text-gray-900 hover:text-gray-500 transition-colors"></a>
+                        <div id="cart-icon-container" class="relative cursor-pointer p-2">
+            <!-- SVG Cart Icon -->
+             <div class="ml-[40px]">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <!-- Badge -->
+            <span id="cart-count" class="absolute top-0 right-0 bg-black text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center ml-[22px]font-bold">0</span>
+        </div>
+                   
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div id="overlay" class="fixed inset-0 bg-black/40 z-[60] hidden opacity-0 transition-opacity"></div>
+    
+    <div id="mobile-menu" class="fixed top-0 left-0 bottom-0 w-80 bg-white z-[70] p-6 shadow-2xl flex flex-col">
+        <div class="flex justify-between items-center mb-10">
+            <span class="text-xl font-bold">MENU</span>
+            <button id="close-btn" class="text-gray-500 hover:text-black">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+        
+        <div class="flex flex-col space-y-6 text-lg font-medium">
+            <a href="index.html" class="border-b border-gray-100 pb-2">Home</a>
+            <a href="#" class="border-b border-gray-100 pb-2">Shop All</a>
+            <a href="#" class="border-b border-gray-100 pb-2">Men</a>
+            <a href="#" class="border-b border-gray-100 pb-2">Women</a>
+            <a href="#" class="text-red-600">Sale</a>
+        </div>
+
+        <div class="mt-auto pt-10 border-t border-gray-100">
+            <div class="flex flex-col space-y-4 text-sm text-gray-500">
+                <a href="#">My Account</a>
+                <a href="newArrivals.html">Order Tracking</a>
+                <a href="i">New Arrivals</a>
+            </div>
+        </div>
+    </div>
+
+   <main class="pt-32 pb-20 ">
+    <div class="max-w-7xl mx-auto px-4">
+        
+        <div class="mb-12">
+            <h1 class="text-4xl-white font-bold tracking-tighte color-red">NEW ARRIVALS</h1>
+        </div>
+
+        <div class="container">
+            
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Manfinity Homme Men's Cartoon Bull Pattern Drop Shoulder Drawstring Hoodie.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">IDY Premium Hoodie</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦45,000.00</p>
+                </div>
+
+                <button 
+                    onclick="addToCart('IDY Premium Hoodie', 45000, 'images/arrival-1.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Men 1pc Striped Print Shirt.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                       <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-4 py-0.7 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/MEN QUALITY CLOTHES.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                       <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/download (9).jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                       <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/new arrivals.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                       <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Vintage Print Denim Shirt.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/red.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/download (13).jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/20 zapatos (por menos de 100 euros) para acertar en la temporada BBC.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/download (14).jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Men 1pc Striped Print Shirt.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Pants for Men.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/download (15).jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/7 Best Affordable Colognes for Men in 2025.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Muoja – Schnürschuhe Aus Kunstleder - Schwarz _ 45.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Casual Leather Shoes For Men - Korean Style, Breathable Summer Business Formal Versatile New Footwear.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/download (16).jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/introducing your new summer essential_ Dahlia ✨.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Carll™ – Sneakers für Stilbewusste Puristen - Schwarz _ 39.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+            <div class="child">
+                <div class="image-container group relative overflow-hidden">
+                    <img src="images/Men Two Tone Letter & Tropical Print Zip Up Thermal Hoodie Without Tee.jpg" alt="New Item" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">   <span class="absolute top-3 left-3 bg-black text-white text-[10px] px-2 py-1 tracking-widest uppercase">New</span> 
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-medium text-gray-900">Heavyweight Oversized Tee</h3>
+                    <p class="text-sm text-gray-500 mt-1">₦25,000.00</p>
+                </div>
+                <button 
+                    onclick="addToCart('Heavyweight Oversized Tee', 25000, 'images/arrival-2.jpg')" 
+                    class="add-btn mt-4 w-full border border-black py-2 text-sm font-bold uppercase transition-all hover:bg-black hover:text-white">
+                    Add to Cart
+                </button>
+            </div>
+
+            </div>
+    </div>
+     <div id="payout-section" class="max-w-4xl mx-auto hidden transition-all duration-500">
+        <div class="bg-white p-8 rounded-2xl shadow-xl border-t-3 border-black">
+            <h2 class="text-1xl font-bold mb-6 italic tracking-tight underline">Payout Summary</h2>
+            
+            <div id="cart-items-list" class="space-y-4 mb-8">
+                <!-- Items injected here via JS -->
+            </div>
+
+            <div class="border-t pt-6 space-y-2">
+                <div class="flex justify-between text-gray-500">
+                    <span>Subtotal</span>
+                    <span id="subtotal-val">$0</span>
+                </div>
+                <div class="flex justify-between text-gray-500">
+                    <span>Shipping</span>
+                    <span>Calculated at checkout</span>
+                </div>
+                <div class="flex justify-between text-xl font-bold pt-4">
+                    <span>Total Due</span>
+                    <span id="total-val">$0</span>
+                </div>
+            </div>
+
+            <button onclick="processCheckout()" class="w-full mt-8 bg-black text-white py-4 rounded-xl font-bold text-lg hover:bg-zinc-900 transition-all">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>   <footer>
+      <footer class="footer-sharp bg-black">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2 class="footer-logo">IDY CONCEPTS</h2>
+            <p class="footer-tagline">Defining the future of luxury streetwear.</p>
+        </div>
+
+        <div class="footer-socials">
+            <span class="social-title">Connect with us</span>
+            <div class="social-icons text-black">
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-1 1-2 1.25C19 3.13 17 2 15 2c-3.5 0-6 3-6 6v1c-5 0-8-3-8-3s-1 4 2 6c-1.5 0-3-1-3-1s0 5 4 6c-1 1-3 1-3 1s1 3 6 3 9-4 9-12c0-.5 0-1-.1-1.5L22 4z"></path></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-nav">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 IDY CONCEPTS. All Rights Reserved.
+    </div>
+</footer>
+    </footer>
+</main>
+    <script src="script.js"></script>
+</body>
+</html>
